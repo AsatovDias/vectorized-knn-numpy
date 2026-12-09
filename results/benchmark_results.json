@@ -1,0 +1,57 @@
+{
+  "config": {
+    "dataset_sizes": [
+      500,
+      2000,
+      5000
+    ],
+    "n_test": 200,
+    "n_features": 20,
+    "n_neighbors": 5,
+    "metric": "euclidean"
+  },
+  "benchmarks": [
+    {
+      "n_train": 500,
+      "n_test": 200,
+      "n_features": 20,
+      "n_neighbors": 5,
+      "naive_loop_ms": 196.38,
+      "vectorized_numpy_ms": 4.21,
+      "sklearn_brute_ms": 7.56,
+      "speedup_vs_naive": 46.6,
+      "exact_match_vs_sklearn_pct": 100.0,
+      "exact_match_vs_naive_pct": 100.0,
+      "accuracy_vectorized_pct": 85.5,
+      "accuracy_sklearn_pct": 85.5
+    },
+    {
+      "n_train": 2000,
+      "n_test": 200,
+      "n_features": 20,
+      "n_neighbors": 5,
+      "naive_loop_ms": 758.52,
+      "vectorized_numpy_ms": 25.63,
+      "sklearn_brute_ms": 5.6,
+      "speedup_vs_naive": 29.6,
+      "exact_match_vs_sklearn_pct": 100.0,
+      "exact_match_vs_naive_pct": 100.0,
+      "accuracy_vectorized_pct": 90.0,
+      "accuracy_sklearn_pct": 90.0
+    },
+    {
+      "n_train": 5000,
+      "n_test": 200,
+      "n_features": 20,
+      "n_neighbors": 5,
+      "naive_loop_ms": 2001.46,
+      "vectorized_numpy_ms": 36.49,
+      "sklearn_brute_ms": 6.58,
+      "speedup_vs_naive": 54.8,
+      "exact_match_vs_sklearn_pct": 100.0,
+      "exact_match_vs_naive_pct": 100.0,
+      "accuracy_vectorized_pct": 94.5,
+      "accuracy_sklearn_pct": 94.5
+    }
+  ]
+}
